@@ -1,0 +1,5 @@
+{
+  "name": "Stepping Stones Patient App",
+  "description": "A secure, mobile-first patient companion app for symptom tracking, care planning, and assessments.",
+  "requestFramePermissions": []
+}
